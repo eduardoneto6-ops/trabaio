@@ -1,0 +1,10 @@
+# Ignorar as bibliotecas do ambiente virtual local
+venv/
+env/
+# Ignorar o banco de dados local (nao queremos enviar dados de teste pro servidor)
+db.sqlite3
+# Ignorar lixo temporal de processamento do Python
+__pycache__/
+*.pyc
+# Ignorar senhas e credenciais privadas (se existirem)
+.env
